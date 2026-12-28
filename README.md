@@ -76,7 +76,7 @@ For convenience during evaluation, the platform includes pre-configured demo acc
 |---|---|---|---|
 | **Farmer** | `farmer@agrismart.org` | `farmerpassword123` | Pre-configured with active farms, crops, and order history |
 | **Admin** | `admin@agrismart.org` | `adminpassword123` | Full access to Admin Portal, user directory, and order status controls |
-| **Ayush** | `ayush@agrismart.org` | `ayushpassword123` | Hindi-default farmer profile with chickpea crop cycles |
+| **ansh** | `ansh@agrismart.org` | `anshpassword123` | Hindi-default farmer profile with chickpea crop cycles |
 
 *(The login page also provides one-click autofill buttons for these accounts).*
 
@@ -134,5 +134,5 @@ agrismart/
 - ✅ **Rural Accessibility**: Clean iconography, high color contrast, bilingual language toggles, and mobile-first responsive layout.
 
 ---
-*Created by Ayush Birthire for SmartBridge / SkillWallet Full-Stack MERN Evaluation.*
+*Created by Ansh pandey *
 
